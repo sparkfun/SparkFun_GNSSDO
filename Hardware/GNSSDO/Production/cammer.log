@@ -1,0 +1,21 @@
+2026-12-22 13:39:44,809 - root - INFO - Running CAMmer
+2026-12-22 13:39:44,809 - root - INFO - ['-l', 'F.Cu,In1.Cu,In2.Cu,B.Cu,F.Paste,B.Paste,F.Silkscreen,B.Silkscreen,F.Mask,B.Mask', '-e', 'Edge.Cuts,User.Comments,User.1']
+2026-12-22 13:39:44,810 - root - INFO - CAMMER START: 2026-12-22T13:39:44.810071
+2026-12-22 13:39:49,648 - root - INFO - 
+START: 2026-12-22T13:39:44.810071
+Board saved by user.
+Zones filled by CAMmer.
+Renaming C:/Users/pc235/Documents/GitHub/SparkFun_RTK_mosaic-T/Hardware/GNSSDO/Production/SparkPNT_GNSSDO_panelized-F_Cu.gbr to C:/Users/pc235/Documents/GitHub/SparkFun_RTK_mosaic-T/Hardware/GNSSDO/Production/SparkPNT_GNSSDO_panelized.GTL
+Renaming C:/Users/pc235/Documents/GitHub/SparkFun_RTK_mosaic-T/Hardware/GNSSDO/Production/SparkPNT_GNSSDO_panelized-In1_Cu.gbr to C:/Users/pc235/Documents/GitHub/SparkFun_RTK_mosaic-T/Hardware/GNSSDO/Production/SparkPNT_GNSSDO_panelized.GL2
+Renaming C:/Users/pc235/Documents/GitHub/SparkFun_RTK_mosaic-T/Hardware/GNSSDO/Production/SparkPNT_GNSSDO_panelized-In2_Cu.gbr to C:/Users/pc235/Documents/GitHub/SparkFun_RTK_mosaic-T/Hardware/GNSSDO/Production/SparkPNT_GNSSDO_panelized.GL3
+Renaming C:/Users/pc235/Documents/GitHub/SparkFun_RTK_mosaic-T/Hardware/GNSSDO/Production/SparkPNT_GNSSDO_panelized-B_Cu.gbr to C:/Users/pc235/Documents/GitHub/SparkFun_RTK_mosaic-T/Hardware/GNSSDO/Production/SparkPNT_GNSSDO_panelized.GBL
+Renaming C:/Users/pc235/Documents/GitHub/SparkFun_RTK_mosaic-T/Hardware/GNSSDO/Production/SparkPNT_GNSSDO_panelized-F_Paste.gbr to C:/Users/pc235/Documents/GitHub/SparkFun_RTK_mosaic-T/Hardware/GNSSDO/Production/SparkPNT_GNSSDO_panelized.GTP
+Renaming C:/Users/pc235/Documents/GitHub/SparkFun_RTK_mosaic-T/Hardware/GNSSDO/Production/SparkPNT_GNSSDO_panelized-B_Paste.gbr to C:/Users/pc235/Documents/GitHub/SparkFun_RTK_mosaic-T/Hardware/GNSSDO/Production/SparkPNT_GNSSDO_panelized.GBP
+Renaming C:/Users/pc235/Documents/GitHub/SparkFun_RTK_mosaic-T/Hardware/GNSSDO/Production/SparkPNT_GNSSDO_panelized-F_Silkscreen.gbr to C:/Users/pc235/Documents/GitHub/SparkFun_RTK_mosaic-T/Hardware/GNSSDO/Production/SparkPNT_GNSSDO_panelized.GTO
+Renaming C:/Users/pc235/Documents/GitHub/SparkFun_RTK_mosaic-T/Hardware/GNSSDO/Production/SparkPNT_GNSSDO_panelized-B_Silkscreen.gbr to C:/Users/pc235/Documents/GitHub/SparkFun_RTK_mosaic-T/Hardware/GNSSDO/Production/SparkPNT_GNSSDO_panelized.GBO
+Renaming C:/Users/pc235/Documents/GitHub/SparkFun_RTK_mosaic-T/Hardware/GNSSDO/Production/SparkPNT_GNSSDO_panelized-F_Mask.gbr to C:/Users/pc235/Documents/GitHub/SparkFun_RTK_mosaic-T/Hardware/GNSSDO/Production/SparkPNT_GNSSDO_panelized.GTS
+Renaming C:/Users/pc235/Documents/GitHub/SparkFun_RTK_mosaic-T/Hardware/GNSSDO/Production/SparkPNT_GNSSDO_panelized-B_Mask.gbr to C:/Users/pc235/Documents/GitHub/SparkFun_RTK_mosaic-T/Hardware/GNSSDO/Production/SparkPNT_GNSSDO_panelized.GBS
+Renaming C:/Users/pc235/Documents/GitHub/SparkFun_RTK_mosaic-T/Hardware/GNSSDO/Production/SparkPNT_GNSSDO_panelized-Edge_Cuts.gbr to C:/Users/pc235/Documents/GitHub/SparkFun_RTK_mosaic-T/Hardware/GNSSDO/Production/SparkPNT_GNSSDO_panelized.GKO
+Drill report: C:\Users\pc235\Documents\GitHub\SparkFun_RTK_mosaic-T\Hardware\GNSSDO\Production\drill_report.rpt
+
+2026-12-22 13:39:54,617 - root - INFO - CAMmer complete

@@ -1,0 +1,14 @@
+2026-12-22 13:37:20,915 - root - INFO - Running Panelizer
+2026-12-22 13:37:20,917 - root - INFO - ['--panelx', '190.500000', '--panely', '139.700000', '--smaller', '--vscorelayer', 'User.Comments', '--vscoretextlayer', 'User.Comments', '--gapx', '0.000000', '--gapy', '12.700000', '--hrail', '6.35', '--vrail', '6.35', '--fiducialpos', '0.25', '--fiducialslr']
+2026-12-22 13:37:20,919 - root - INFO - PANELIZER START: 2026-12-22T13:37:20.919509
+2026-12-22 13:37:27,654 - root - INFO - 
+START: 2026-12-22T13:37:20.919509
+Board saved by user.
+Zones filled by Panelizer.
+
+Board: C:\Users\pc235\Documents\GitHub\SparkFun_RTK_mosaic-T\Hardware\GNSSDO\Production\SparkPNT_GNSSDO_panelized.kicad_pcb
+Board dimensions: 150.65 x 101.60 mm.
+You can fit 1 x 1 boards on the panel.
+Zones refilled by Panelizer.
+
+2026-12-22 13:37:29,806 - root - INFO - Panelizer complete
