@@ -6,7 +6,7 @@
 	(paper "USLetter")
 	(title_block
 		(title "Level Shifting 10MHz")
-		(date "2026-12-21")
+		(date "2026-12-22")
 		(rev "v2.0")
 	)
 	(lib_symbols
@@ -11155,9 +11155,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "c3f8ae42-3f36-4665-b7cd-93ef427d7c25")
 		(property "Reference" "J8"
-			(at 234.95 113.538 0)
+			(at 234.6325 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11167,7 +11168,7 @@
 			)
 		)
 		(property "Value" "SMA_Edge"
-			(at 238.76 116.84 90)
+			(at 234.6325 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

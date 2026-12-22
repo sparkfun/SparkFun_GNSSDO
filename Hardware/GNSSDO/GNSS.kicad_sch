@@ -6,7 +6,7 @@
 	(paper "USLetter")
 	(title_block
 		(title "GNSS")
-		(date "2026-12-21")
+		(date "2026-12-22")
 		(rev "v2.0")
 	)
 	(lib_symbols
@@ -5939,7 +5939,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SparkFun-Jumper:SolderJumper_2_Bridged"
+		(symbol "SparkFun-Jumper:Jumper_Measure"
 			(pin_numbers
 				(hide yes)
 			)
@@ -5962,7 +5962,7 @@
 					)
 				)
 			)
-			(property "Value" ""
+			(property "Value" "Measure"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5972,7 +5972,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SparkFun-Jumper:Jumper_2_NC_Trace"
+			(property "Footprint" "SparkFun-Jumper:Jumper_2_PTH_SMD_Combo-NC"
 				(at -0.254 -4.572 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6027,7 +6027,7 @@
 					)
 				)
 			)
-			(symbol "SolderJumper_2_Bridged_0_1"
+			(symbol "Jumper_Measure_0_1"
 				(rectangle
 					(start -0.508 0.508)
 					(end 0.508 -0.508)
@@ -6112,7 +6112,7 @@
 					)
 				)
 			)
-			(symbol "SolderJumper_2_Bridged_1_1"
+			(symbol "Jumper_Measure_1_1"
 				(pin passive line
 					(at -2.54 0 0)
 					(length 1.27)
@@ -6142,295 +6142,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "SparkFun-Jumper:SolderJumper_3_Bridged123"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "JP"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 3.81 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "SparkFun-Jumper:Jumper_3_NC-2_Trace"
-				(at 0.254 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Solder Jumper, 3-pole, pins 1+2+3 closed/bridged"
-				(at 0 -11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "SparkFun Solder Jumper SPDT"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SolderJumper*Bridged123*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SolderJumper_3_Bridged123_0_1"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -2.032 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 1.016) (xy -1.016 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.016 0.508)
-					(end -0.508 -0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(arc
-					(start -1.016 -1.016)
-					(mid -2.0276 0)
-					(end -1.016 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -1.016 -1.016)
-					(mid -2.0276 0)
-					(end -1.016 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -0.508 1.016)
-					(end 0.508 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -1.27) (xy 0 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 0.508 0.508)
-					(end 1.016 -0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(arc
-					(start 1.016 1.016)
-					(mid 2.0276 0)
-					(end 1.016 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 1.016 1.016)
-					(mid 2.0276 0)
-					(end 1.016 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 1.016) (xy 1.016 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 2.032 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SolderJumper_3_Bridged123_1_1"
-				(pin passive line
-					(at -2.54 0 0)
-					(length 1.27)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 1.27)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 180)
-					(length 1.27)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7485,170 +7196,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SparkFun-Resistor:2.2k_0603"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "2.2k"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "SparkFun-Resistor:R_0603_1608Metric"
-				(at 0 -4.318 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-				(at 0 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor"
-				(at 0 -11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "PROD_ID" "RES-08272"
-				(at 0 -6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "SparkFun R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "2.2k_0603_0_1"
-				(polyline
-					(pts
-						(xy -1.524 0) (xy -1.143 1.016) (xy -0.762 0) (xy -0.381 -1.016) (xy 0 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0.381 1.016) (xy 0.762 0) (xy 1.143 -1.016) (xy 1.524 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "2.2k_0603_1_1"
-				(pin passive line
-					(at -2.54 0 0)
-					(length 1.016)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 180)
-					(length 1.016)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -7970,15 +7517,14 @@
 		)
 		(uuid "66171a09-e7c6-41e3-a940-55e62c4803de")
 	)
-	(text "Open jumper U\nto isolate 10MHz"
+	(text "Open jumper to\nisolate 10MHz"
 		(exclude_from_sim no)
-		(at 220.726 117.094 0)
+		(at 226.822 116.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 				(color 132 132 132 1)
 			)
-			(justify left)
 		)
 		(uuid "6c735518-5387-47de-aa4c-d9defeb0df50")
 	)
@@ -8287,16 +7833,6 @@
 			(type default)
 		)
 		(uuid "076d9014-756a-4b42-9150-596f65aeeccb")
-	)
-	(wire
-		(pts
-			(xy 198.12 146.05) (xy 198.12 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0890878c-0017-45f7-8eb0-520c05c5a4dc")
 	)
 	(wire
 		(pts
@@ -8620,16 +8156,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 151.13) (xy 194.31 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3eee9aaf-91ce-4dbf-bc82-c619e278f792")
-	)
-	(wire
-		(pts
 			(xy 201.93 121.92) (xy 203.2 121.92)
 		)
 		(stroke
@@ -8731,7 +8257,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 156.21) (xy 241.3 154.94)
+			(xy 214.63 156.21) (xy 214.63 154.94)
 		)
 		(stroke
 			(width 0)
@@ -9143,16 +8669,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 156.21) (xy 194.31 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "79793f98-e4e8-4ced-b1e2-7c20f2b0efa1")
-	)
-	(wire
-		(pts
 			(xy 54.61 162.56) (xy 58.42 162.56)
 		)
 		(stroke
@@ -9263,7 +8779,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 148.59) (xy 233.68 149.86)
+			(xy 207.01 148.59) (xy 207.01 149.86)
 		)
 		(stroke
 			(width 0)
@@ -9331,16 +8847,6 @@
 			(type default)
 		)
 		(uuid "98483cd8-92e5-4182-b61d-bc8cf231e0b5")
-	)
-	(wire
-		(pts
-			(xy 200.66 149.86) (xy 201.93 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98a890db-276c-4b78-8f80-ac246a762154")
 	)
 	(wire
 		(pts
@@ -9464,16 +8970,6 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 157.48) (xy 194.31 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aeecd525-d21d-40c0-a9bc-10c15bee6f9f")
-	)
-	(wire
-		(pts
 			(xy 63.5 73.66) (xy 64.77 73.66)
 		)
 		(stroke
@@ -9491,16 +8987,6 @@
 			(type default)
 		)
 		(uuid "b0029e96-949a-489d-8cd3-739e9054013d")
-	)
-	(wire
-		(pts
-			(xy 203.2 157.48) (xy 201.93 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b0e5f8d6-1133-48f1-9904-ea76bbe1a331")
 	)
 	(wire
 		(pts
@@ -9592,16 +9078,6 @@
 			(type default)
 		)
 		(uuid "bc29c442-80f0-4fed-84f2-f2263d9d4417")
-	)
-	(wire
-		(pts
-			(xy 201.93 151.13) (xy 201.93 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c14d75ce-fe61-4872-9e55-54ea0d0b9de3")
 	)
 	(wire
 		(pts
@@ -9867,27 +9343,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 149.86) (xy 195.58 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e0c0249d-0970-49be-ac34-9df94284b01e")
-	)
-	(wire
-		(pts
-			(xy 201.93 156.21) (xy 201.93 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1f7a866-b200-41a5-a9d3-f93c3e8ceba3")
-	)
-	(wire
-		(pts
-			(xy 233.68 154.94) (xy 233.68 156.21)
+			(xy 207.01 154.94) (xy 207.01 156.21)
 		)
 		(stroke
 			(width 0)
@@ -9967,7 +9423,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 149.86) (xy 241.3 148.59)
+			(xy 214.63 149.86) (xy 214.63 148.59)
 		)
 		(stroke
 			(width 0)
@@ -10078,6 +9534,30 @@
 		(uuid "06e5b3b3-8daf-4e12-902e-51aa784f2e7f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 50.0524 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SDA2_A"
+		(shape input)
+		(at 201.93 121.92 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "13025d23-a901-461f-8c26-fa6e5f10fdb0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 192.111 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10281,30 +9761,6 @@
 			)
 		)
 	)
-	(global_label "ESP18{slash}SDA2"
-		(shape input)
-		(at 201.93 121.92 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3192fa0a-ce68-444b-93d0-59c393979943")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 186.7892 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "ETH_RXD1"
 		(shape input)
 		(at 63.5 68.58 180)
@@ -10318,30 +9774,6 @@
 		(uuid "393a2bc6-c96f-41c9-8fdf-4c854022ec72")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 51.1411 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "ESP19{slash}SCL2"
-		(shape input)
-		(at 201.93 124.46 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3f3df5fe-d78a-47da-b65d-320086ed12f7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 186.8497 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10665,6 +10097,30 @@
 			)
 		)
 	)
+	(global_label "SCL2_A"
+		(shape input)
+		(at 201.93 124.46 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "88ea26d3-fd51-4110-9ae1-23d27c938c6e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 192.1715 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "LED_PVT"
 		(shape input)
 		(at 99.06 114.3 0)
@@ -10953,30 +10409,6 @@
 			)
 		)
 	)
-	(global_label "ESP18{slash}SDA2"
-		(shape input)
-		(at 193.04 157.48 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c7af32ac-48bf-4d58-8cc8-e59c50275fe5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 177.8992 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "ETH_RXDV"
 		(shape input)
 		(at 63.5 83.82 180)
@@ -11230,30 +10662,6 @@
 		(uuid "f63700ac-1697-418d-b492-9a8d6f4d160f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 228.2591 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "ESP19{slash}SCL2"
-		(shape input)
-		(at 203.2 157.48 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f8c5e2be-2294-4f82-a096-309d30150d27")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 218.2803 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13401,7 +12809,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 233.68 156.21 0)
+		(at 207.01 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13411,7 +12819,7 @@
 		(dnp no)
 		(uuid "29d250aa-18af-4db5-9cbc-c93b02aa5672")
 		(property "Reference" "#PWR0173"
-			(at 233.68 162.56 0)
+			(at 207.01 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13422,7 +12830,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 233.68 160.02 0)
+			(at 207.01 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13432,7 +12840,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 233.68 156.21 0)
+			(at 207.01 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13443,7 +12851,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 156.21 0)
+			(at 207.01 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13454,7 +12862,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 233.68 156.21 0)
+			(at 207.01 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13471,99 +12879,6 @@
 			(project "SparkPNT_GNSSDO"
 				(path "/e3dd3ae4-244d-4cba-9cca-5d2abf83f29a/1004b21d-c362-4c5d-adad-4952c3ff3811"
 					(reference "#PWR0173")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "SparkFun-Resistor:2.2k_0603")
-		(at 201.93 153.67 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2e2fce77-4c5e-4998-9e56-372a39c36c7d")
-		(property "Reference" "R32"
-			(at 204.47 152.3999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "2.2k"
-			(at 204.47 154.9399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "SparkFun-Resistor:R_0603_1608Metric"
-			(at 206.248 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 210.82 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 213.36 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PROD_ID" "RES-08272"
-			(at 208.788 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d125a741-aac0-419c-8788-e5b2e99b366c")
-		)
-		(pin "1"
-			(uuid "6dfad51d-abf6-4448-b9de-37e5587aeead")
-		)
-		(instances
-			(project "SparkPNT_GNSSDO"
-				(path "/e3dd3ae4-244d-4cba-9cca-5d2abf83f29a/1004b21d-c362-4c5d-adad-4952c3ff3811"
-					(reference "R32")
 					(unit 1)
 				)
 			)
@@ -13993,6 +13308,86 @@
 			(project "SparkPNT_GNSSDO"
 				(path "/e3dd3ae4-244d-4cba-9cca-5d2abf83f29a/1004b21d-c362-4c5d-adad-4952c3ff3811"
 					(reference "TP22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SparkFun-Jumper:Jumper_Measure")
+		(at 224.79 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "373c8ee8-45fa-4742-98b1-2967b1b5b528")
+		(property "Reference" "JP24"
+			(at 224.79 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10MHz"
+			(at 224.79 120.396 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SparkFun-Jumper:Jumper_2_PTH_SMD_Combo-NC"
+			(at 224.536 127.762 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
+			(at 224.79 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3c9db228-4649-4a88-93a7-2fd5653b5268")
+		)
+		(pin "2"
+			(uuid "e4b338b5-bb9e-4a8a-ba95-8dcd29ba6bc4")
+		)
+		(instances
+			(project "SparkPNT_GNSSDO"
+				(path "/e3dd3ae4-244d-4cba-9cca-5d2abf83f29a/1004b21d-c362-4c5d-adad-4952c3ff3811"
+					(reference "JP24")
 					(unit 1)
 				)
 			)
@@ -14548,182 +13943,6 @@
 			(project "SparkPNT_GNSSDO"
 				(path "/e3dd3ae4-244d-4cba-9cca-5d2abf83f29a/1004b21d-c362-4c5d-adad-4952c3ff3811"
 					(reference "#PWR088")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "SparkFun-Jumper:SolderJumper_3_Bridged123")
-		(at 198.12 149.86 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "483146a6-6df7-468c-9d3d-a04584bcdffe")
-		(property "Reference" "JP14"
-			(at 198.12 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 198.12 152.654 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "SparkFun-Jumper:Jumper_3_NC-2_Trace"
-			(at 197.866 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Solder Jumper, 3-pole, pins 1+2+3 closed/bridged"
-			(at 198.12 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9a7394e7-8698-483b-bdf1-44b0c4b8f944")
-		)
-		(pin "3"
-			(uuid "89885a7d-05ba-4b0c-94d6-6a6871c08495")
-		)
-		(pin "1"
-			(uuid "c328d8c0-4705-47aa-aac2-64d813c4ca07")
-		)
-		(instances
-			(project "SparkPNT_GNSSDO"
-				(path "/e3dd3ae4-244d-4cba-9cca-5d2abf83f29a/1004b21d-c362-4c5d-adad-4952c3ff3811"
-					(reference "JP14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "SparkFun-Resistor:2.2k_0603")
-		(at 194.31 153.67 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5107c851-9b52-4190-b4d9-fc4e88342e7d")
-		(property "Reference" "R31"
-			(at 191.77 152.3999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2.2k"
-			(at 191.77 154.9399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "SparkFun-Resistor:R_0603_1608Metric"
-			(at 198.628 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 203.2 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 205.74 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PROD_ID" "RES-08272"
-			(at 201.168 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ed8cc26a-c1ef-45a1-a603-58c970dba19d")
-		)
-		(pin "1"
-			(uuid "415d466a-5285-491e-90cc-be11f587eb15")
-		)
-		(instances
-			(project "SparkPNT_GNSSDO"
-				(path "/e3dd3ae4-244d-4cba-9cca-5d2abf83f29a/1004b21d-c362-4c5d-adad-4952c3ff3811"
-					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -17007,85 +16226,6 @@
 		)
 	)
 	(symbol
-		(lib_id "SparkFun-Jumper:SolderJumper_2_Bridged")
-		(at 224.79 123.19 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9a564043-a078-4ce0-89b5-fefb6451b79a")
-		(property "Reference" "U.1"
-			(at 224.79 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 224.79 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "SparkFun-Jumper:Jumper_2_NC_Trace"
-			(at 224.536 127.762 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 224.79 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
-			(at 224.79 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "07acc600-93e9-4191-bc0d-9be36e177396")
-		)
-		(pin "2"
-			(uuid "92bf96c4-6015-4777-9cd0-640ac6591528")
-		)
-		(instances
-			(project "SparkPNT_GNSSDO"
-				(path "/e3dd3ae4-244d-4cba-9cca-5d2abf83f29a/1004b21d-c362-4c5d-adad-4952c3ff3811"
-					(reference "U.1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "SparkFun-Connector:TestPoint_PTH")
 		(at 59.69 109.22 90)
 		(unit 1)
@@ -17165,7 +16305,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 241.3 156.21 0)
+		(at 214.63 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17175,7 +16315,7 @@
 		(dnp no)
 		(uuid "a2b70ef4-e446-42ee-b4ee-e34784d6fc90")
 		(property "Reference" "#PWR0175"
-			(at 241.3 162.56 0)
+			(at 214.63 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17186,7 +16326,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 241.3 160.02 0)
+			(at 214.63 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17196,7 +16336,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 241.3 156.21 0)
+			(at 214.63 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17207,7 +16347,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 241.3 156.21 0)
+			(at 214.63 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17218,7 +16358,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 241.3 156.21 0)
+			(at 214.63 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17319,7 +16459,7 @@
 	)
 	(symbol
 		(lib_id "SparkFun-PowerSymbol:3.3V_A")
-		(at 233.68 148.59 0)
+		(at 207.01 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17330,7 +16470,7 @@
 		(fields_autoplaced yes)
 		(uuid "aa9a078f-961f-4228-8df9-43c98af87ec8")
 		(property "Reference" "#PWR0275"
-			(at 233.68 152.4 0)
+			(at 207.01 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17341,7 +16481,7 @@
 			)
 		)
 		(property "Value" "3.3V_A"
-			(at 233.68 144.78 0)
+			(at 207.01 144.78 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -17351,7 +16491,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 233.68 148.59 0)
+			(at 207.01 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17362,7 +16502,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 148.59 0)
+			(at 207.01 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17373,7 +16513,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"3.3V_A\""
-			(at 233.68 154.94 0)
+			(at 207.01 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17957,7 +17097,7 @@
 	)
 	(symbol
 		(lib_id "SparkFun-Capacitor:10uF_0603_10V_20%")
-		(at 233.68 152.4 0)
+		(at 207.01 152.4 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -17969,7 +17109,7 @@
 		(fields_autoplaced yes)
 		(uuid "bdc98073-c527-4198-8445-03abadb4316f")
 		(property "Reference" "C47"
-			(at 229.87 151.1299 0)
+			(at 203.2 151.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17980,7 +17120,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 229.87 153.6699 0)
+			(at 203.2 153.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17991,7 +17131,7 @@
 			)
 		)
 		(property "Footprint" "SparkFun-Capacitor:C_0603_1608Metric"
-			(at 233.68 163.83 0)
+			(at 207.01 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18002,7 +17142,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
-			(at 233.68 168.91 0)
+			(at 207.01 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18013,7 +17153,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 233.68 171.45 0)
+			(at 207.01 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18024,7 +17164,7 @@
 			)
 		)
 		(property "PROD_ID" "CAP-20155"
-			(at 234.95 166.37 0)
+			(at 208.28 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18035,7 +17175,7 @@
 			)
 		)
 		(property "Voltage" "10V"
-			(at 229.87 153.6699 0)
+			(at 203.2 153.6699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18047,7 +17187,7 @@
 			)
 		)
 		(property "Tolerance" "20%"
-			(at 229.87 156.2099 0)
+			(at 203.2 156.2099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18355,84 +17495,6 @@
 			(project "SparkPNT_GNSSDO"
 				(path "/e3dd3ae4-244d-4cba-9cca-5d2abf83f29a/1004b21d-c362-4c5d-adad-4952c3ff3811"
 					(reference "TP30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "SparkFun-PowerSymbol:3.3V_A")
-		(at 198.12 146.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "da20884b-0c3e-4e6c-8056-87751494b778")
-		(property "Reference" "#PWR0198"
-			(at 198.12 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3.3V_A"
-			(at 198.12 142.24 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 198.12 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"3.3V_A\""
-			(at 198.12 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6e3d680b-5a82-4920-a4d5-0a6da7774ee0")
-		)
-		(instances
-			(project "SparkPNT_GNSSDO"
-				(path "/e3dd3ae4-244d-4cba-9cca-5d2abf83f29a/1004b21d-c362-4c5d-adad-4952c3ff3811"
-					(reference "#PWR0198")
 					(unit 1)
 				)
 			)
@@ -19313,7 +18375,7 @@
 	)
 	(symbol
 		(lib_id "SparkFun-Capacitor:0.1uF_0603_25V_20%")
-		(at 241.3 152.4 0)
+		(at 214.63 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19324,7 +18386,7 @@
 		(fields_autoplaced yes)
 		(uuid "f84386ca-1d70-4260-ab9d-bef57e7f6e55")
 		(property "Reference" "C48"
-			(at 245.11 151.1299 0)
+			(at 218.44 151.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19335,7 +18397,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 245.11 153.6699 0)
+			(at 218.44 153.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19346,7 +18408,7 @@
 			)
 		)
 		(property "Footprint" "SparkFun-Capacitor:C_0603_1608Metric"
-			(at 241.3 163.83 0)
+			(at 214.63 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19357,7 +18419,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
-			(at 241.3 166.37 0)
+			(at 214.63 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19368,7 +18430,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 241.3 171.45 0)
+			(at 214.63 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19379,7 +18441,7 @@
 			)
 		)
 		(property "PROD_ID" "CAP-00810"
-			(at 241.3 168.91 0)
+			(at 214.63 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19390,7 +18452,7 @@
 			)
 		)
 		(property "Voltage" "25V"
-			(at 245.11 153.6699 0)
+			(at 218.44 153.6699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19402,7 +18464,7 @@
 			)
 		)
 		(property "Tolerance" "20%"
-			(at 245.11 156.2099 0)
+			(at 218.44 156.2099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19739,7 +18801,7 @@
 	)
 	(symbol
 		(lib_id "SparkFun-PowerSymbol:3.3V_A")
-		(at 241.3 148.59 0)
+		(at 214.63 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19750,7 +18812,7 @@
 		(fields_autoplaced yes)
 		(uuid "fd2b0fa8-7274-4c91-9d31-c2a48b107f82")
 		(property "Reference" "#PWR0276"
-			(at 241.3 152.4 0)
+			(at 214.63 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19761,7 +18823,7 @@
 			)
 		)
 		(property "Value" "3.3V_A"
-			(at 241.3 144.78 0)
+			(at 214.63 144.78 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -19771,7 +18833,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 241.3 148.59 0)
+			(at 214.63 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19782,7 +18844,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 241.3 148.59 0)
+			(at 214.63 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19793,7 +18855,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"3.3V_A\""
-			(at 241.3 154.94 0)
+			(at 214.63 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

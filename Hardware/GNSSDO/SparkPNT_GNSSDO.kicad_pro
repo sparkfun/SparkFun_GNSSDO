@@ -917,7 +917,7 @@
         "uuid": "e3dd3ae4-244d-4cba-9cca-5d2abf83f29a"
       }
     ],
-    "used_designators": "#PWR178,#PWR198,#PWR268-276,C58,C77,TP51,U19",
+    "used_designators": "#PWR168,#PWR174,#PWR176,#PWR178,#PWR198,#PWR262-278,C58,C77-78,TP51,U19-20,JP14,JP23-24,R31-32,R60-62",
     "variants": []
   },
   "sheets": [
