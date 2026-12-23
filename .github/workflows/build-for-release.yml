@@ -57,15 +57,24 @@ jobs:
           docker cp gnssdo_image:/GNSSDO_Firmware.ino.bin .
           docker container rm gnssdo_image
 
-      - name: Rename binary
+      - name: Rename binary and update latest firmware manifest
         run: |
-          cd ./Firmware
-          mv GNSSDO_Firmware.ino.bin Binaries/${{ env.FILENAME_PREFIX }}${{ env.FILE_ENDING_UNDERSCORE }}.bin
+          firmware_binary="${FILENAME_PREFIX}${FILE_ENDING_UNDERSCORE}.bin"
+          mv "Firmware/GNSSDO_Firmware.ino.bin" "Firmware/Binaries/${firmware_binary}"
+          if [[ "$BRANCH" == "main" ]]; then
+            firmware_version="${FILE_ENDING_NOUNDERSCORE#_v}"
+            jq \
+              --arg version "$firmware_version" \
+              --arg url "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/Firmware/Binaries/${firmware_binary}" \
+              '.Configurations[0].Version = $version | .Configurations[0].URL = $url' \
+              Latest-Firmware.json > Latest-Firmware.json.tmp
+            mv Latest-Firmware.json.tmp Latest-Firmware.json
+          fi
 
-      - name: Commit and push binary
+      - name: Commit and push firmware
         uses: actions-js/push@master
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          directory: ./Firmware/Binaries
+          directory: .
           branch: ${{ env.BRANCH }}
-          message: 'Push firmware Binary'
+          message: 'Publish firmware binary and update latest firmware manifest'
