@@ -514,6 +514,13 @@ The **[/Firmware/Binaries](https://github.com/sparkfun/SparkFun_GNSSDO/tree/main
 
 You can update or reload the firmware using the [SparkFun RTK Firmware Uploader](https://github.com/sparkfun/SparkFun_RTK_Firmware_Uploader).
 
+The repository also includes the following scripts in [Firmware/Utils](https://github.com/sparkfun/SparkFun_GNSSDO/tree/main/Firmware/Utils):
+
+* `ESP32_FLASHER.bat` - uploads firmware on Windows
+* `ESP32_FLASHER.sh` - uploads firmware on Linux and macOS
+* `ESP32_FLASH_ERASE.bat` - erases the flash on Windows
+* `ESP32_FLASHER_ERASE.sh` - erases the flash on Linux and macOS
+
 See [below](#fontawesome-solid-screwdriver-wrench-uploading-firmware---using-esptool) for details on how to upload with esptool from the command line.
 
 ## :fontawesome-solid-screwdriver-wrench: Compiling Firmware - using Docker
@@ -594,23 +601,54 @@ You may find the `.elf` file useful if you are trying to debug the code with [me
 
 The [SparkFun RTK Firmware Uploader](https://github.com/sparkfun/SparkFun_RTK_Firmware_Uploader) contains a copy of Espressif's esptool. It is esptool that actually performs the code upload.
 
+The bundled scripts upload the application firmware at address `0x10000`. Run them from the repository root.
+
+On Windows:
+
+```
+Firmware\Utils\ESP32_FLASHER.bat COM5
+Firmware\Utils\ESP32_FLASHER.bat Firmware\Binaries\GNSSDO_Firmware_v3_0.bin COM5
+Firmware\Utils\ESP32_FLASH_ERASE.bat COM5
+```
+
+On Linux or macOS:
+
+```
+./Firmware/Utils/ESP32_FLASHER.sh /dev/ttyUSB0
+./Firmware/Utils/ESP32_FLASHER.sh Firmware/Binaries/GNSSDO_Firmware_v3_0.bin /dev/ttyUSB0
+./Firmware/Utils/ESP32_FLASHER_ERASE.sh /dev/ttyUSB0
+```
+
+The scripts with no firmware file use `Latest-Firmware.json` to select the matching binary from `Firmware/Binaries`.
+
 If you want to upload new firmware manually from the command line, here are the commands:
 
 ```
-esptool.py --chip esp32 --port /dev/ttyUSB0 --baud 460800 --before default_reset --after no_reset write_flash -z --flash_mode dio --flash_freq 80m --flash_size detect 0x1000 RTK_Surveyor.ino.bootloader.bin 0x8000 RTK_Surveyor_Partitions_16MB.bin 0xe000 boot_app0.bin 0x10000 GNSSDO_Firmware.ino.bin
+esptool.py --chip esp32 --port /dev/ttyUSB0 --baud 460800 --before default-reset --after hard-reset write-flash -z --flash-mode dio --flash-freq 80m --flash-size detect 0x1000 RTK_Surveyor.ino.bootloader.bin 0x8000 RTK_Surveyor_Partitions_16MB.bin 0xe000 boot_app0.bin 0x10000 GNSSDO_Firmware.ino.bin
 ```
 
-followed by:
-
-```
-esptool.py --chip esp32 --port /dev/ttyUSB0 --before default_reset run
-```
-
-On Windows, you can replace `esptool.py` with `esptool.exe`. You can find a copy of `esptool.exe` in the [Utils](https://github.com/sparkfun/SparkFun_GNSSDO/tree/release_candidate/Firmware/Utils) folder.
+On Windows, you can replace `esptool.py` with `esptool.exe`. You can find a copy of `esptool.exe` in the [Utils](https://github.com/sparkfun/SparkFun_GNSSDO/tree/main/Firmware/Utils) folder.
 
 On Windows, replace `/dev/ttyUSB0` with the name of your CH340 COM port: `COM1` or similar.
 
+On macOS, serial devices are identified in `/dev` as names beginning with `cu.`. For example, list available CH340 ports with:
+
+```
+ls /dev/cu.*
+```
+
+Then replace `/dev/ttyUSB0` with the matching device name, such as `/dev/cu.usbserial-110` or `/dev/cu.wchusbserial110`.
+
 You can find copies of `RTK_Surveyor.ino.bootloader.bin`, `RTK_Surveyor_Partitions_16MB.bin` and `boot_app0.bin` in the [Firmware Uploader resource folder](https://github.com/sparkfun/SparkFun_RTK_Firmware_Uploader/tree/main/RTK_Firmware_Uploader/resource).
+
+!!! warning
+	If the ESP32 bootloader or partition table becomes corrupted, the application firmware and erase scripts may not recover the board. These areas can only be fixed by flashing all of the following from the [Firmware Uploader resource folder](https://github.com/sparkfun/SparkFun_RTK_Firmware_Uploader/tree/main/RTK_Firmware_Uploader/resource):
+
+	```
+	0x1000 RTK_Surveyor.ino.bootloader.bin
+	0x8000 RTK_Surveyor_Partitions_16MB.bin
+	0xe000 boot_app0.bin
+	```
 
 Enjoy!
 
